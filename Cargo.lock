@@ -1037,9 +1037,9 @@ dependencies = [
 
 [[package]]
 name = "envtest"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "96cb3391c91509df883cbf2354ce838236fb998f9342a92b1c2986009e09953d"
+checksum = "96b310cdb7e65fd3925bb2693166e483d12bd5c8cc7fae2176526fc5e8736ae7"
 dependencies = [
  "k8s-openapi",
  "kube",
