@@ -21,9 +21,9 @@ dependencies = [
 
 [[package]]
 name = "actix-http"
-version = "3.22.3"
+version = "3.25.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "538e4a072ba8ac33259db2fbacd60d6a800a0253e47d90f3ae992bbaca7838d6"
+checksum = "cd2eecd86556e54ac1e95b9b675ec8297b5cda0b7c2ed95924a8b3b75128f889"
 dependencies = [
  "actix-codec",
  "actix-service",
@@ -40,6 +40,7 @@ dependencies = [
  "foldhash 0.2.0",
  "futures-core",
  "h2 0.3.27",
+ "hashify",
  "http 0.2.12",
  "httparse",
  "httpdate",
@@ -71,9 +72,9 @@ dependencies = [
 
 [[package]]
 name = "actix-router"
-version = "0.5.4"
+version = "0.5.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "14f8c75c51892f18d9c46150c5ac7beb81c95f78c8b83a634d49f4ca32551fe7"
+checksum = "e20c217b79d460af5cb3b6883627c49eee92cae4ab7c07e3c269560f958cfe36"
 dependencies = [
  "bytestring",
  "cfg-if",
@@ -132,9 +133,9 @@ dependencies = [
 
 [[package]]
 name = "actix-web"
-version = "4.22.0"
+version = "4.25.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd70880333bc952a278093e6e47be1742c7a52603ae62d2895ff8d3ade306b39"
+checksum = "69af45a3327f12eb4e92df90d24decf6198d270e91c580acd48699e9dea71033"
 dependencies = [
  "actix-codec",
  "actix-http",
@@ -154,10 +155,12 @@ dependencies = [
  "foldhash 0.2.0",
  "futures-core",
  "futures-util",
+ "hashify",
  "impl-more",
  "itoa",
  "language-tags",
  "log",
+ "memchr",
  "mime",
  "once_cell",
  "pin-project-lite",
@@ -176,9 +179,9 @@ dependencies = [
 
 [[package]]
 name = "actix-web-codegen"
-version = "4.6.0"
+version = "4.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4357272ed7e7ed928f2e6bbb4e422257d0bd4e36f80477faa2f794984b16e386"
+checksum = "413128106f674164cde70a2814ae4a5b89eed203dc4d358183905139a0e58417"
 dependencies = [
  "actix-router",
  "proc-macro2",
@@ -1389,6 +1392,17 @@ name = "hashbrown"
 version = "0.17.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
+
+[[package]]
+name = "hashify"
+version = "0.3.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f1966622962302c79db357eb51f3ef711f31f484722dabda3fb1874d5edd82eb"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.9",
+]
 
 [[package]]
 name = "heck"
